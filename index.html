@@ -3,105 +3,112 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GAME TITLE | 公式サイト</title>
-  <meta name="description" content="自作インディーゲームの公式ウェブサイト（仮）。">
-  <!-- OGP / Twitter Card -->
-  <meta property="og:title" content="GAME TITLE | 公式サイト">
-  <meta property="og:description" content="ここにゲームの短いキャッチコピーが入ります。">
+  <title>SEA言語のゲーム</title>
+  <meta name="description" content="SEA言語のチカラでイルカディアを救え！">
+  <meta property="og:title" content="SEA言語のゲーム">
+  <meta property="og:description" content="SEA言語のチカラでイルカディアを救え！">
   <meta property="og:type" content="website">
   <meta property="og:image" content="./images/ogp.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="./images/favicon.png" type="image/png">
+  <link rel="icon" href="./images/favicon.png">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <!-- 追従ヘッダー & ストア導線 -->
   <header class="site-header">
-    <a href="#top" class="header-brand">GAME TITLE</a>
-    <nav class="header-nav">
-      <a href="#trailer">PV</a>
-      <a href="#features">特徴</a>
-      <a href="#gallery">スクショ</a>
-      <a href="#spec">基本情報</a>
-      <a href="#guideline">配信規約</a>
+    <a href="#" class="header-brand">GAME OF SEA LANGUAGE</a>
+    <nav class="header-nav" aria-label="メインナビゲーション">
+      <a href="#story">STORY</a>
+      <a href="#character">CHARACTER</a>
+      <a href="#system">SYSTEM</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#info">INFO</a>
     </nav>
     <a href="https://store.steampowered.com/" target="_blank" rel="noopener" class="cta-btn">Steamで見る</a>
   </header>
 
-  <main id="top">
-    <!-- ファーストビュー -->
+  <main>
     <section class="hero">
-      <img src="./images/keyvisual.svg" alt="キービジュアル" class="hero-bg">
+      <img src="./images/keyvisual.svg" alt="SEA言語のゲーム キービジュアル" class="hero-bg">
       <div class="hero-content">
-        <img src="./images/logo.svg" alt="タイトルロゴ" class="hero-logo">
-        <p class="hero-copy">ここに3秒で世界観が伝わるキャッチコピーが入ります。</p>
+        <img src="./images/logo.svg" alt="SEA言語のゲーム ロゴ" class="hero-logo">
+        <p class="hero-copy">SEA言語のチカラでイルカディアを救え！</p>
         <a href="https://store.steampowered.com/" target="_blank" rel="noopener" class="cta-btn cta-large">ウィッシュリストに登録</a>
       </div>
     </section>
 
-    <!-- PV / トレーラー枠 -->
-    <section id="trailer" class="section">
-      <h2>TRAILER</h2>
+    <section id="story" class="section">
+      <h2>STORY &amp; WORLD</h2>
+      <p class="lead">
+        海のプログラミング言語「SEA言語」。<br>
+        超・高性能AI搭載型OS「WUMIX」が解読に成功し、
+        かつては魔法扱いだったそれも、現代のイルカディアでは誰もが使えるものになっていました。<br>
+        ところが、ある日、そんなイルカディアにウイルスたちが攻め込んできます！
+      </p>
+    </section>
+
+    <section id="character" class="section">
+      <h2>CHARACTER</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <img src="./images/feature-1.svg" alt="ガブリ" loading="lazy">
+          <h3>ガブリ</h3>
+          <p>シャチのしっぽのイケてるかわいい子</p>
+        </article>
+        <article class="feature-card">
+          <img src="./images/feature-2.svg" alt="クジラコ" loading="lazy">
+          <h3>クジラコ</h3>
+          <p>クジラのしっぽのイケてるお姉さん</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="system" class="section">
+      <h2>SYSTEM</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <img src="./images/feature-1.svg" alt="「SEA言語」のチカラ" loading="lazy">
+          <h3>「SEA言語」のチカラ</h3>
+          <p>イルカディアで大ブームの魔法「SEA言語」でウイルスをやっつけろ！</p>
+        </article>
+        <article class="feature-card">
+          <img src="./images/feature-2.svg" alt="王道の手触りとテンポ" loading="lazy">
+          <h3>システムは王道RPG！</h3>
+          <p>コマンド選択式バトルの王道RPGです！</p>
+        </article>
+        <article class="feature-card">
+          <img src="./images/feature-3.svg" alt="旅を楽しもう" loading="lazy">
+          <h3>旅を楽しもう</h3>
+          <p>イルカさんやあざらしたちに会いに行こう！</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>MOVIE &amp; GALLERY</h2>
       <div class="video-wrap">
         <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="公式PV" allowfullscreen loading="lazy"></iframe>
       </div>
-    </section>
-
-    <!-- ゲーム概要 & 特徴 -->
-    <section id="features" class="section">
-      <h2>ABOUT</h2>
-      <p class="lead">
-        ここに「誰が・何を・どうするゲームか」を3〜4行で簡潔にまとめた紹介文が入ります。<br>
-        システムの魅力やプレイ感、ストーリーの導入を短く伝えます。
-      </p>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <img src="./images/feature-1.svg" alt="特徴1" loading="lazy">
-          <h3>特徴タイトル 1</h3>
-          <p>ゲームシステムやセールスポイントの短い説明文が入ります。</p>
-        </article>
-        <article class="feature-card">
-          <img src="./images/feature-2.svg" alt="特徴2" loading="lazy">
-          <h3>特徴タイトル 2</h3>
-          <p>ゲームシステムやセールスポイントの短い説明文が入ります。</p>
-        </article>
-        <article class="feature-card">
-          <img src="./images/feature-3.svg" alt="特徴3" loading="lazy">
-          <h3>特徴タイトル 3</h3>
-          <p>ゲームシステムやセールスポイントの短い説明文が入ります。</p>
-        </article>
+      <div class="gallery-grid" style="margin-top: 2rem;">
+        <img src="./images/ss-1.svg" alt="SEA言語イベント" class="gallery-item" loading="lazy">
+        <img src="./images/ss-2.svg" alt="バトル画面" class="gallery-item" loading="lazy">
+        <img src="./images/ss-3.svg" alt="探索・会話シーン" class="gallery-item" loading="lazy">
+        <img src="./images/ss-4.svg" alt="UI画面" class="gallery-item" loading="lazy">
       </div>
     </section>
 
-    <!-- スクリーンショットギャラリー -->
-    <section id="gallery" class="section">
-      <h2>SCREENSHOTS</h2>
-      <div class="gallery-grid">
-        <img src="./images/ss-1.svg" alt="スクリーンショット1" class="gallery-item" loading="lazy">
-        <img src="./images/ss-2.svg" alt="スクリーンショット2" class="gallery-item" loading="lazy">
-        <img src="./images/ss-3.svg" alt="スクリーンショット3" class="gallery-item" loading="lazy">
-        <img src="./images/ss-4.svg" alt="スクリーンショット4" class="gallery-item" loading="lazy">
-      </div>
-    </section>
-
-    <!-- スペック・基本情報 -->
-    <section id="spec" class="section">
-      <h2>SPEC</h2>
+    <section id="info" class="section">
+      <h2>INFO</h2>
       <table class="spec-table">
-        <tr><th>タイトル</th><td>GAME TITLE（仮）</td></tr>
-        <tr><th>ジャンル</th><td>RPG / アクション（仮）</td></tr>
-        <tr><th>対応OS</th><td>Windows / macOS</td></tr>
+        <tr><th>タイトル</th><td>SEA言語のゲーム</td></tr>
+        <tr><th>ジャンル</th><td>RPG</td></tr>
+        <tr><th>対応OS</th><td>Windows</td></tr>
         <tr><th>プレイ人数</th><td>1人</td></tr>
-        <tr><th>発売日</th><td>202X年 予定</td></tr>
-        <tr><th>価格</th><td>未定</td></tr>
-        <tr><th>開発</th><td>制作者名 / サークル名</td></tr>
+        <tr><th>発売日</th><td>2027年 予定</td></tr>
+        <tr><th>価格</th><td>800円</td></tr>
+        <tr><th>開発</th><td>一角ジェミニ</td></tr>
       </table>
-    </section>
 
-    <!-- 配信ガイドライン & プレスキット -->
-    <section id="guideline" class="section">
-      <h2>GUIDELINE &amp; PRESS</h2>
-      <div class="guideline-box">
+      <div class="guideline-box" style="margin-top: 2rem;">
         <h3>動画配信・二次創作ガイドライン</h3>
         <ul>
           <li>個人・法人を問わず、プレイ動画の配信・投稿・収益化が可能です。</li>
@@ -109,23 +116,23 @@
           <li>公序良俗に反する利用や、ゲームデータの再配布はご遠慮ください。</li>
         </ul>
       </div>
+
       <div class="link-row">
-        <a href="#" class="sub-btn">プレスキットをダウンロード (ZIP)</a>
-        <a href="https://x.com/" target="_blank" rel="noopener" class="sub-btn">公式 X (Twitter)</a>
-        <a href="#" class="sub-btn">お問い合わせフォーム</a>
+        <a href="#" class="sub-btn">プレスキット (ZIP)</a>
+        <a href="https://x.com/" target="_blank" rel="noopener" class="sub-btn">公式 X</a>
+        <a href="#" class="sub-btn">お問い合わせ</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Developer Name. All Rights Reserved. | <a href="#">プライバシーポリシー</a></p>
+    <p>&copy; 2026 一角ジェミニ</p>
   </footer>
 
-  <!-- スクリーンショット拡大モーダル -->
   <div id="lightbox" class="lightbox" hidden>
     <button type="button" id="lb-close" class="lb-btn lb-close" aria-label="閉じる">&times;</button>
     <button type="button" id="lb-prev" class="lb-btn lb-prev" aria-label="前へ">&#8249;</button>
-    <img id="lb-img" src="" alt="拡大画像">
+    <img id="lb-img" src="" alt="">
     <button type="button" id="lb-next" class="lb-btn lb-next" aria-label="次へ">&#8250;</button>
   </div>
 
